@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Searchable City Table</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+  #q { width: 360px; padding: 10px; font-size: 16px; margin-bottom: 12px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid #ddd; padding: 8px; }
+  th { position: sticky; top: 0; background: #90EE90; z-index: 1; }
+  tr:nth-child(even) { background: #fafafa; }
+  tr:hover { background: #eef6ff; }
+</style>
+<script>
+function doSearch() {
+  var filter = document.getElementById('q').value.toLowerCase();
+  var rows = document.querySelectorAll('#tbl tbody tr');
+  rows.forEach(function(r) {
+    var text = r.innerText.toLowerCase();
+    r.style.display = text.indexOf(filter) > -1 ? '' : 'none';
+  });
+}
+</script>
+</head>
+<body>
+<h2>All Cities</h2>
+<input id="q" type="text" onkeyup="doSearch()" placeholder="Search city/product... (e.g., 'MUMBAI' or 'RO')">
+<table id="tbl">
+  <thead>
+    <tr><th>City</th><th>p1</th><th>p2</th><th>p3</th><th>p4</th><th>p5</th><th>p6</th><th>p7</th><th>p8</th><th>p9</th><th>p10</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>GUNTUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>NELLORE</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>VIJAYWADA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>VISHAKHAPATNAM</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>GUWAHTI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>BEGUSARAI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>DANAPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>DARBHANGA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KISHANGANJ</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>MUZAFFARPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>PATNA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>SAMSTIPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>SITAMADHI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>RAIPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>DELHI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>DR</td><td>WD</td><td>WC</td></tr>
+<tr><td>FARIDABAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>GAZIYABAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>WD</td><td>0</td><td>0</td></tr>
+<tr><td>NOIDA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>WD</td><td>0</td><td>0</td></tr>
+<tr><td>AHMEDABAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>ANAND</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>DFZ</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>ANKLESHWAR</td><td>FZ</td><td>WM</td><td>MW</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>BHARUCH</td><td>FZ</td><td>WM</td><td>MW</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>DAMAN</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>GANDHINAGAR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>JAMNAGAR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>MORBI</td><td>FZ</td><td>WM</td><td>MW</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>NADIYAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>DFZ</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>NAVSARI</td><td>FZ</td><td>WM</td><td>MW</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>RAJKOT</td><td>FZ</td><td>WM</td><td>MW</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>SILVASA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>SURAT</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>VADODRA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>VALSAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>VAPI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>FARIDABAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>GURGAON</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>WD</td><td>0</td><td>0</td></tr>
+<tr><td>GURUGRAM</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>WD</td><td>0</td><td>0</td></tr>
+<tr><td>PANCHKULA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>PANIPAT</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>JAMSHEDPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>RANCHI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>DHANBAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>BOKARO</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>BANGLORE</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>DW</td><td>DR</td><td>0</td></tr>
+<tr><td>BELGAM</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>MANGLORE</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>MYSORE</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>CALICAT</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>ERNACOLAM</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KOCHI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KOZHIKODE</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>PALLAKAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>BHOPAL</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>INDORE</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>JABALPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>AKOLA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>SATARA</td><td>FZ</td><td>WM</td><td>MW</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>AURANGABAD</td><td>FZ</td><td>WM</td><td>MW</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>GOA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>DR</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KOLHAPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>MUMBAI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DW</td><td>DR</td><td>CRT TV</td><td>0</td></tr>
+<tr><td>NAGPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>NASHIK</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>PUNE</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DW</td><td>DR</td><td>0</td><td>0</td></tr>
+<tr><td>SANGLI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>SOLAPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>BHUVNESHWAR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>CUTTCK</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KHORDA</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>PURI</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>AMRITASAR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>CHANDHIGARH</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>JALANDHAR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KHARAR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>LUDHIYANA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>MOHALI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>ZIRAKPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>ALWAR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>JAIPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>JODHPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KOTA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>CHENGALPATTU</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>CHENNAI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>COIMBATORE</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>DINDIGUL</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>ERODE</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KANCHIPURM</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KANYAKUMARI</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KARUR </td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KUMBAKONM</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>NAGERCOIL</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>NAMAKKAL</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>PONDICHERRY</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>SELAM</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TENKASI</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>THANJAVUR</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>THOOTHUKUDI</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TIRUCHENDUR</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TIRUCHENGODE</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TIRUCHIRAPALLI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TIRUNELVELI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TIRUVALLUR</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TRICHY</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TRIPPUR</td><td>FZ</td><td>WM</td><td>AC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>HYDERABAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>WD</td><td>CO</td><td>0</td></tr>
+<tr><td>SIKANDRABAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>WD</td><td>CO</td><td>0</td></tr>
+<tr><td>AGRA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>ALLAHABAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>BADOHI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>CHANDOLI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>GAZIPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>GAZIYABAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>WD</td><td>0</td><td>0</td></tr>
+<tr><td>GONDA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>GORAKHPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>HAPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>JAUNPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KANPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>LUCKNOW</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DW</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>MATHURA</td><td>TV</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>MEERUT</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>MIRZAPUR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>MORADABAD</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>VARANASI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>DFZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>DEHRADUN</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>HARIDWAR</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>RISHIKESH</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>ROORKI</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>RO</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>HAWRA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>GYZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>HOOGLY</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>GYZ</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>KOLKATA</td><td>FZ</td><td>WM</td><td>MW</td><td>AC</td><td>TV</td><td>RO</td><td>GYZ</td><td>0</td><td>0</td><td>0</td></tr>
+  </tbody>
+</table>
+</body>
+</html>
